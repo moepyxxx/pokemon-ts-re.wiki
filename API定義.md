@@ -5,41 +5,54 @@ APIのルールは下記です。NestjsのAPIサーバーへアクセスしま�
 ## bookPokemons
 
 - GET
-  - body: {
-    offset: number;
-    limit: numner;
-    filter: TFilter; -- 未実装のため一旦割愛
-  }
-  - response: TSummaryBookPokemon;
+```
+body: {
+  offset: number;
+  limit: numner;
+  filter: TFilter; -- 未実装のため一旦割愛
+}
+response: TSummaryBookPokemon;
+```
 
 ### bookPokemon/:id
 
 - GET
-  - response: TBookPokemon;
+```
+response: {
+  bookPokemons: TBookPokemon;
+  isNext: boolean;
+};
+```
 
 ## types
 
 - GET
-  - response: TType[];
-
+```
+response: TType[];
+```
 ### types/:id
-
 - GET
-  - body: TType;
-
+```
+body: TType;
+```
 ## searchplaces
 - GET
-  - response: TSearchPlace[];
-
+```
+response: TSearchPlace[];
+```
 ### searchplaces/:id
 - GET
-  - response: TSearchPlace;
+```
+response: TSearchPlace;
+```
 
 ## news
-- GET
-  - response: TSummaryNews[];
-
+GET
+```
+response: TSummaryNews[];
+```
 ### news/:id
 - GET
-  - response: TNews[];
-  
+```
+response: TNews[];
+```
