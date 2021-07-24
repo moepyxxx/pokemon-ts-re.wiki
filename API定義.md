@@ -11,7 +11,10 @@ body: {
   limit: numner;
   filter: TFilter; -- 未実装のため一旦割愛
 }
-response: TSummaryBookPokemon;
+response: {
+  bookPokemons: TSummaryBookPokemon;
+  isNext: boolean;
+};
 ```
 
 ### bookPokemon/:id
